@@ -1,0 +1,46 @@
+{
+  "name": "keynote-report",
+  "version": "1.0.0",
+  "description": "Automated research and presentation generator for any topic",
+  "main": "scripts/generate_report_ppt.js",
+  "scripts": {
+    "generate": "node scripts/generate_report_ppt.js",
+    "test": "node scripts/generate_report_ppt.js test.md test.pptx"
+  },
+  "keywords": [
+    "presentation",
+    "report",
+    "research",
+    "ppt",
+    "slides",
+    "automation",
+    "keynote"
+  ],
+  "author": "WorkBuddy AI",
+  "license": "MIT",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/keynote-report.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/keynote-report/issues"
+  },
+  "homepage": "https://github.com/yourusername/keynote-report#readme",
+  "codebuddy": {
+    "type": "skill",
+    "category": "research-presentation",
+    "triggers": [
+      "制作.*PPT",
+      "生成.*报告.*PPT",
+      "研究.*并.*演示",
+      "Keynote.*报告"
+    ]
+  }
+}

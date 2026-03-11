@@ -1,0 +1,32 @@
+{
+  "name": "keynote-report",
+  "displayName": "Keynote Report Generator",
+  "version": "1.0.0",
+  "description": "Automated research and presentation generator for any topic. Searches authoritative sources (McKinsey, Gartner, Stanford), generates Markdown reports, and creates professional PPT presentations with theme-aware color schemes.",
+  "author": "WorkBuddy AI",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/keynote-report",
+  "repository": "https://github.com/yourusername/keynote-report",
+  "keywords": ["presentation", "report", "research", "ppt", "slides", "automation"],
+  "category": "skills",
+  "icon": "📊",
+  "capabilities": [
+    "web-search",
+    "markdown-generation",
+    "ppt-generation",
+    "theme-adaptation"
+  ],
+  "dependencies": {
+    "node": ">=14.0.0",
+    "npm": ["pptxgenjs"],
+    "runtime": ["node", "npm"]
+  },
+  "triggers": [
+    "制作.*PPT",
+    "生成.*报告.*PPT",
+    "研究.*并.*演示",
+    "Keynote.*报告"
+  ],
+  "supportedLocales": ["zh-CN", "en-US"],
+  "minCodeBuddyVersion": "1.0.0"
+}
